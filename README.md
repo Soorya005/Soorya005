@@ -1,88 +1,28 @@
-<h2 align="left">Hi ! My name is Soorya A P and I'm a former ethical hacker</h2>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=soorya005"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=soorya005&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=soorya005&mode=dark&v=2026-11-11" width="100%" alt="Soorya A P's repositories as a metro map, one line per language" />
+</picture></a>
 
-###
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-<p align="left">  I’m currently not doing anything <br> Offically Re"tired"<br> <br>📫 How to reach me apsoorya2020@gmail.com<br>📄 Know about my experiences www.linkedin.com/in/sooryaap</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=soorya005&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=soorya005&mode=dark&v=2026-11-11" width="100%" alt="About Soorya A P: Ex Cybersecurity Researcher @Hackprove · || Respect @MSNightmare" />
+</picture>
 
-###
+<a href="https://github.com/Soorya005/tor-onion-hidden-site"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=soorya005&i=0&r=tor-onion-hidden-site&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=soorya005&i=0&r=tor-onion-hidden-site&mode=dark&v=2026-11-11" width="49%" alt="tor-onion-hidden-site: Hosting a dark web hidden site using XAMPP &amp; Tor on Windows" /></picture></a> <a href="https://github.com/Soorya005/Assembler"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=soorya005&i=1&r=Assembler&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=soorya005&i=1&r=Assembler&mode=dark&v=2026-11-11" width="49%" alt="Assembler: " /></picture></a>
+<a href="https://github.com/Soorya005/CodeChat"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=soorya005&i=2&r=CodeChat&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=soorya005&i=2&r=CodeChat&mode=dark&v=2026-11-11" width="49%" alt="CodeChat: Mini Project s6" /></picture></a> <a href="https://github.com/VyshnavPradeep/aura"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=soorya005&i=3&r=aura&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=soorya005&i=3&r=aura&mode=dark&v=2026-11-11" width="49%" alt="aura: " /></picture></a>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Soorya005&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://streak-stats.demolab.com?user=Soorya005&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Soorya005&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=soorya005&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=soorya005&mode=dark&v=2026-11-11" width="100%" alt="Languages: Python, Java, TypeScript, JavaScript, HTML, CSS" />
+</picture>
 
-###
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=soorya005&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=soorya005&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="30" alt="debian logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="30" alt="linux logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="30" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-</div>
+<a href="https://github.com/soorya005">GitHub</a>
 
-###
-
-<div align="left">
-  <a href="soorya._005" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-  <a href="apsoorya2020@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  </a>
-  <a href="https://www.linkedin.com/in/sooryaap/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://tryhackme.com/r/p/Sungod005" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=TryHackMe&logo=tryhackme&label=&color=88cc14&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="tryhackme logo"  />
-  </a>
-</div>
-
-###
-
-![Snake animation](https://github.com/Soorya005/Soorya005/blob/output/snake.svg)
-
-###
-
-<div align="center">
-  <img src="https://profile-counter.glitch.me/Soorya005/count.svg?"  />
-</div>
-
-###
-
-<div align="center">
-  <a href="https://medium.com/feed/@sooryaap10d">Latest Medium Posts</a>
-
-</div>
-
-###
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app?username=Soorya005&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Soorya005&radius=16&theme=react&area=true&order=5" height="300" alt="activity-graph graph"  />
-</div>
-
-###
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=soorya005">GitSkins</a></sub>
